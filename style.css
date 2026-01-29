@@ -1,0 +1,233 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+min-height: 100vh;
+padding-bottom: 40px;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 25px 40px;
+background: white;
+border-radius: 0 0 25px 25px;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+margin-bottom: 30px;
+}
+
+header h1 {
+margin: 0;
+color: #333;
+font-size: 28px;
+font-weight: 600;
+}
+
+.btn {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+padding: 12px 24px;
+text-decoration: none;
+border-radius: 25px;
+font-weight: 600;
+transition: all 0.3s ease;
+box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 25px;
+padding: 30px;
+max-width: 1400px;
+margin: 0 auto;
+}
+
+.card {
+background: white;
+padding: 0;
+border-radius: 20px;
+text-align: center;
+overflow: hidden;
+box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+transition: all 0.3s ease;
+}
+
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.card img {
+width: 100%;
+height: 280px;
+object-fit: cover;
+border-radius: 0;
+display: block;
+}
+
+.card h3 {
+margin: 20px 15px 15px;
+color: #333;
+font-size: 20px;
+font-weight: 600;
+}
+
+.acoes {
+display: flex;
+justify-content: center;
+gap: 15px;
+margin: 20px 15px 25px;
+}
+
+.acoes a {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+padding: 10px 20px;
+text-decoration: none;
+border-radius: 20px;
+font-weight: 500;
+font-size: 14px;
+transition: all 0.3s ease;
+box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+}
+
+.acoes a:hover {
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(102, 126, 234, 0.5);
+}
+
+.acoes button {
+background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 20px;
+cursor: pointer;
+font-weight: 500;
+font-size: 14px;
+transition: all 0.3s ease;
+box-shadow: 0 3px 10px rgba(245, 87, 108, 0.3);
+}
+
+.acoes button:hover {
+transform: translateY(-2px);
+box-shadow: 0 5px 15px rgba(245, 87, 108, 0.5);
+}
+
+.form {
+max-width: 500px;
+margin: 40px auto;
+display: flex;
+flex-direction: column;
+gap: 20px;
+padding: 40px;
+background: white;
+border-radius: 25px;
+box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.form h1 {
+color: #333;
+margin: 0 0 20px 0;
+text-align: center;
+font-size: 32px;
+}
+
+.form label {
+font-weight: 600;
+color: #555;
+margin-bottom: 5px;
+font-size: 15px;
+}
+
+input[type="text"],
+textarea {
+padding: 12px 18px;
+font-size: 16px;
+border: 2px solid #e0e0e0;
+border-radius: 15px;
+transition: all 0.3s ease;
+font-family: inherit;
+}
+
+input[type="file"] {
+padding: 12px 18px;
+font-size: 16px;
+border: 2px dashed #e0e0e0;
+border-radius: 15px;
+transition: all 0.3s ease;
+font-family: inherit;
+background: #f9f9f9;
+cursor: pointer;
+}
+
+input[type="file"]:hover {
+border-color: #667eea;
+background: #f0f0ff;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+outline: none;
+border-color: #667eea;
+box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+textarea {
+resize: vertical;
+min-height: 120px;
+}
+
+button[type="submit"],
+.form button {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+border: none;
+padding: 14px 28px;
+border-radius: 25px;
+cursor: pointer;
+font-weight: 600;
+font-size: 16px;
+transition: all 0.3s ease;
+box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+margin-top: 10px;
+}
+
+button[type="submit"]:hover,
+.form button:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.form a {
+text-align: center;
+color: #667eea;
+text-decoration: none;
+margin-top: 10px;
+font-weight: 500;
+transition: color 0.3s ease;
+}
+
+.form a:hover {
+color: #764ba2;
+text-decoration: underline;
+}
+
+body > h1 {
+text-align: center;
+color: white;
+margin: 40px 0 20px;
+font-size: 36px;
+text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
